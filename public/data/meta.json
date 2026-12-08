@@ -1,0 +1,381 @@
+{
+  "stats": {
+    "totalCanonicalDemons": 1332,
+    "totalGameVersionEntries": 8069,
+    "totalGames": 36,
+    "totalArtVariants": 3461,
+    "totalCollectibleCards": 3461,
+    "demonsWithArt": 1182,
+    "multiArtVariantDemons": 871,
+    "demonsWithChineseName": 506,
+    "demonsWithJapaneseName": 1199,
+    "demonsWithLore": 1196,
+    "demonRarityBreakdown": {
+      "SSR": 268,
+      "R": 301,
+      "UR": 221,
+      "SR": 379,
+      "N": 163
+    },
+    "cardRarityBreakdown": {
+      "SSR": 745,
+      "R": 583,
+      "UR": 893,
+      "SR": 984,
+      "N": 256
+    },
+    "seriesBreakdown": {
+      "Majin Tensei": 297,
+      "SMT": 907,
+      "Devil Survivor": 264,
+      "Dx2": 308,
+      "Persona": 560,
+      "Devil Summoner": 575
+    },
+    "styleBreakdown": {
+      "复古早期版": 112,
+      "金子一马经典": 1965,
+      "D×2 3D": 434,
+      "衍生作立绘": 491,
+      "土居政之重绘/新绘": 119,
+      "副岛成记 / Persona": 329,
+      "SMT IV 客座画师": 11
+    },
+    "topArtists": [
+      [
+        "金子一马",
+        1846
+      ],
+      [
+        "Atlus 衍生作画师",
+        491
+      ],
+      [
+        "SEGA / Atlus (D×2 3D)",
+        434
+      ],
+      [
+        "副岛成记",
+        329
+      ],
+      [
+        "土居政之",
+        119
+      ],
+      [
+        "金子一马 (现代重制)",
+        119
+      ],
+      [
+        "金子一马 / 早期经典",
+        112
+      ],
+      [
+        "雨宫庆太",
+        6
+      ],
+      [
+        "篠原保",
+        3
+      ],
+      [
+        "竹谷隆之",
+        1
+      ],
+      [
+        "萩原一至",
+        1
+      ]
+    ]
+  },
+  "games": [
+    {
+      "id": "kmt1",
+      "en": "Kyuuyaku Megami Tensei",
+      "zh": "旧约·女神转生",
+      "series": "SMT",
+      "year": 1995,
+      "demonCount": 142
+    },
+    {
+      "id": "smt1",
+      "en": "Shin Megami Tensei",
+      "zh": "真·女神转生",
+      "series": "SMT",
+      "year": 1992,
+      "demonCount": 244
+    },
+    {
+      "id": "smt2",
+      "en": "Shin Megami Tensei II",
+      "zh": "真·女神转生II",
+      "series": "SMT",
+      "year": 1994,
+      "demonCount": 244
+    },
+    {
+      "id": "smtif",
+      "en": "Shin Megami Tensei if...",
+      "zh": "真·女神转生 if...",
+      "series": "SMT",
+      "year": 1994,
+      "demonCount": 255
+    },
+    {
+      "id": "smt9",
+      "en": "Shin Megami Tensei NINE",
+      "zh": "真·女神转生 NINE",
+      "series": "SMT",
+      "year": 2002,
+      "demonCount": 165
+    },
+    {
+      "id": "smt3",
+      "en": "Shin Megami Tensei III: Nocturne",
+      "zh": "真·女神转生III NOCTURNE",
+      "series": "SMT",
+      "year": 2003,
+      "demonCount": 195
+    },
+    {
+      "id": "smtim",
+      "en": "Shin Megami Tensei: IMAGINE",
+      "zh": "真·女神转生 IMAGINE",
+      "series": "SMT",
+      "year": 2007,
+      "demonCount": 320
+    },
+    {
+      "id": "smtsj",
+      "en": "Shin Megami Tensei: Strange Journey",
+      "zh": "真·女神转生 奇妙之旅",
+      "series": "SMT",
+      "year": 2009,
+      "demonCount": 318
+    },
+    {
+      "id": "smtsjr",
+      "en": "SMT: Strange Journey Redux",
+      "zh": "真·女神转生 深渊奇妙之旅",
+      "series": "SMT",
+      "year": 2017,
+      "demonCount": 350
+    },
+    {
+      "id": "smt4",
+      "en": "Shin Megami Tensei IV",
+      "zh": "真·女神转生IV",
+      "series": "SMT",
+      "year": 2013,
+      "demonCount": 426
+    },
+    {
+      "id": "smt4f",
+      "en": "Shin Megami Tensei IV: Apocalypse",
+      "zh": "真·女神转生IV FINAL",
+      "series": "SMT",
+      "year": 2016,
+      "demonCount": 413
+    },
+    {
+      "id": "smt5",
+      "en": "Shin Megami Tensei V",
+      "zh": "真·女神转生V",
+      "series": "SMT",
+      "year": 2021,
+      "demonCount": 242
+    },
+    {
+      "id": "smt5v",
+      "en": "Shin Megami Tensei V: Vengeance",
+      "zh": "真·女神转生V Vengeance",
+      "series": "SMT",
+      "year": 2024,
+      "demonCount": 306
+    },
+    {
+      "id": "dsum",
+      "en": "SMT: Devil Summoner",
+      "zh": "真·女神转生 恶魔召唤师",
+      "series": "Devil Summoner",
+      "year": 1995,
+      "demonCount": 255
+    },
+    {
+      "id": "dssh",
+      "en": "Devil Summoner: Soul Hackers",
+      "zh": "恶魔召唤师 灵魂骇客",
+      "series": "Devil Summoner",
+      "year": 1997,
+      "demonCount": 309
+    },
+    {
+      "id": "krch",
+      "en": "Raidou Kuzunoha vs. The Soulless Army",
+      "zh": "恶魔召唤师 葛叶雷道 对 超力兵团",
+      "series": "Devil Summoner",
+      "year": 2006,
+      "demonCount": 75
+    },
+    {
+      "id": "krao",
+      "en": "Raidou Kuzunoha vs. King Abaddon",
+      "zh": "恶魔召唤师 葛叶雷道 对 亚巴顿王",
+      "series": "Devil Summoner",
+      "year": 2008,
+      "demonCount": 158
+    },
+    {
+      "id": "rrch",
+      "en": "RAIDOU Remastered",
+      "zh": "雷道 Remastered 超力兵团奇谭",
+      "series": "Devil Summoner",
+      "year": 2025,
+      "demonCount": 133
+    },
+    {
+      "id": "sh2",
+      "en": "Soul Hackers 2",
+      "zh": "灵魂骇客2",
+      "series": "Devil Summoner",
+      "year": 2022,
+      "demonCount": 161
+    },
+    {
+      "id": "p1",
+      "en": "Revelations: Persona",
+      "zh": "女神异闻录 Persona",
+      "series": "Persona",
+      "year": 1996,
+      "demonCount": 100
+    },
+    {
+      "id": "p2is",
+      "en": "Persona 2: Innocent Sin",
+      "zh": "女神异闻录2 罪",
+      "series": "Persona",
+      "year": 1999,
+      "demonCount": 152
+    },
+    {
+      "id": "p2ep",
+      "en": "Persona 2: Eternal Punishment",
+      "zh": "女神异闻录2 罚",
+      "series": "Persona",
+      "year": 2000,
+      "demonCount": 163
+    },
+    {
+      "id": "p3fes",
+      "en": "Persona 3 FES",
+      "zh": "女神异闻录3 FES",
+      "series": "Persona",
+      "year": 2007,
+      "demonCount": 178
+    },
+    {
+      "id": "p3r",
+      "en": "Persona 3 Reload",
+      "zh": "女神异闻录3 Reload",
+      "series": "Persona",
+      "year": 2024,
+      "demonCount": 210
+    },
+    {
+      "id": "p4g",
+      "en": "Persona 4 Golden",
+      "zh": "女神异闻录4 黄金版",
+      "series": "Persona",
+      "year": 2012,
+      "demonCount": 212
+    },
+    {
+      "id": "p5",
+      "en": "Persona 5",
+      "zh": "女神异闻录5",
+      "series": "Persona",
+      "year": 2016,
+      "demonCount": 218
+    },
+    {
+      "id": "p5r",
+      "en": "Persona 5 Royal",
+      "zh": "女神异闻录5 皇家版",
+      "series": "Persona",
+      "year": 2019,
+      "demonCount": 242
+    },
+    {
+      "id": "p5s",
+      "en": "Persona 5 Strikers",
+      "zh": "女神异闻录5 乱战",
+      "series": "Persona",
+      "year": 2020,
+      "demonCount": 84
+    },
+    {
+      "id": "p5t",
+      "en": "Persona 5 Tactica",
+      "zh": "女神异闻录5 战略版",
+      "series": "Persona",
+      "year": 2023,
+      "demonCount": 219
+    },
+    {
+      "id": "pq",
+      "en": "Persona Q",
+      "zh": "女神异闻录Q",
+      "series": "Persona",
+      "year": 2014,
+      "demonCount": 209
+    },
+    {
+      "id": "pq2",
+      "en": "Persona Q2",
+      "zh": "女神异闻录Q2",
+      "series": "Persona",
+      "year": 2018,
+      "demonCount": 273
+    },
+    {
+      "id": "desu1o",
+      "en": "Devil Survivor Overclocked",
+      "zh": "恶魔幸存者 超频",
+      "series": "Devil Survivor",
+      "year": 2011,
+      "demonCount": 137
+    },
+    {
+      "id": "desu2rb",
+      "en": "Devil Survivor 2: Record Breaker",
+      "zh": "恶魔幸存者2 断码",
+      "series": "Devil Survivor",
+      "year": 2015,
+      "demonCount": 256
+    },
+    {
+      "id": "mjn1",
+      "en": "Majin Tensei",
+      "zh": "魔神转生",
+      "series": "Majin Tensei",
+      "year": 1994,
+      "demonCount": 144
+    },
+    {
+      "id": "mjn2",
+      "en": "Majin Tensei II: Spiral Nemesis",
+      "zh": "魔神转生II",
+      "series": "Majin Tensei",
+      "year": 1995,
+      "demonCount": 249
+    },
+    {
+      "id": "dx2",
+      "en": "Dx2 Shin Megami Tensei: Liberation",
+      "zh": "D×2 真·女神转生 Liberation",
+      "series": "Dx2",
+      "year": 2018,
+      "demonCount": 312
+    }
+  ]
+}

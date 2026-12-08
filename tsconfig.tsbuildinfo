@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/types.ts","./src/components/collectionview.tsx","./src/components/compendiumview.tsx","./src/components/demonimage.tsx","./src/components/demonmodal.tsx","./src/components/gachaview.tsx","./src/components/resistbar.tsx","./src/components/statsview.tsx","./src/lib/gacha.ts"],"version":"5.9.3"}
